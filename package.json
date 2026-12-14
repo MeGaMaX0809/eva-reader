@@ -1,0 +1,23 @@
+{
+  "name": "entrelineas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "test": "vitest run",
+    "test:e2e": "pnpm --filter web test:e2e",
+    "typecheck": "pnpm -r typecheck",
+    "demo:build": "node scripts/build-demo-epub.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "jszip": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

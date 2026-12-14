@@ -1,0 +1,5 @@
+packages:
+  - apps/*
+  - packages/*
+# Estructura plana: la necesitará Expo en la etapa 4 y evita rutas demasiado largas en Windows.
+nodeLinker: hoisted
