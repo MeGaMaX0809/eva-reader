@@ -1,6 +1,6 @@
 "use client";
 
-import { exportTranslatedEpub, type EpubBook, type SegmentTranslation } from "@entrelineas/epub-core";
+import { exportTranslatedEpub, type EpubBook, type SegmentTranslation } from "@eva-reader/epub-core";
 import {
   BookTranslator,
   chromeEngine as engine,
@@ -8,7 +8,7 @@ import {
   type Availability,
   type LanguagePair,
   type TranslatorState,
-} from "@entrelineas/translation";
+} from "@eva-reader/translation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { db, segmentCache, type BookRecord } from "@/lib/db";
 

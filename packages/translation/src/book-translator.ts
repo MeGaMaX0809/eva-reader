@@ -1,4 +1,4 @@
-import { segmentDocument, type EpubBook, type SegmentTranslation } from "@entrelineas/epub-core";
+import { segmentDocument, type EpubBook, type SegmentTranslation } from "@eva-reader/epub-core";
 import type { TranslationSession } from "./engine";
 import { translateSegment } from "./translate-segment";
 

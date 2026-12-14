@@ -1,5 +1,5 @@
-import type { SegmentTranslation } from "@entrelineas/epub-core";
-import type { LanguagePair, SegmentCache } from "@entrelineas/translation";
+import type { SegmentTranslation } from "@eva-reader/epub-core";
+import type { LanguagePair, SegmentCache } from "@eva-reader/translation";
 import Dexie, { type EntityTable, type Table } from "dexie";
 
 export interface Position {
@@ -41,6 +41,7 @@ class LibraryDatabase extends Dexie {
   segments!: Table<SegmentRecord, [string, string, number]>;
 
   constructor() {
+    // Nombre anterior del proyecto: cambiarlo haría desaparecer los libros ya guardados en el navegador.
     super("entrelineas");
     this.version(1).stores({
       books: "id, addedAt",

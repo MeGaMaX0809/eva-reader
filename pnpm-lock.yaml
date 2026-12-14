@@ -23,10 +23,10 @@ importers:
 
   apps/web:
     dependencies:
-      '@entrelineas/epub-core':
+      '@eva-reader/epub-core':
         specifier: workspace:*
         version: link:../../packages/epub-core
-      '@entrelineas/translation':
+      '@eva-reader/translation':
         specifier: workspace:*
         version: link:../../packages/translation
       dexie:
@@ -72,7 +72,7 @@ importers:
 
   packages/translation:
     dependencies:
-      '@entrelineas/epub-core':
+      '@eva-reader/epub-core':
         specifier: workspace:*
         version: link:../epub-core
 

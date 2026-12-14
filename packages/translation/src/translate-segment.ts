@@ -1,4 +1,4 @@
-import { matchesMarkers, type Segment, type SegmentTranslation } from "@entrelineas/epub-core";
+import { matchesMarkers, type Segment, type SegmentTranslation } from "@eva-reader/epub-core";
 import type { TranslationSession } from "./engine";
 
 /**

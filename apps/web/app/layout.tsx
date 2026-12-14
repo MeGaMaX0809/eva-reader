@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Entrelíneas", template: "%s · Entrelíneas" },
+  title: { default: "Eva Reader", template: "%s · Eva Reader" },
   description: "Lee y traduce tus libros EPUB sin perder su formato. Todo ocurre en tu dispositivo.",
 };
 

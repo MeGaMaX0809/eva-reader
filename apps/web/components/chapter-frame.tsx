@@ -1,7 +1,7 @@
 "use client";
 
-import { applyTranslation, segmentDocument, type Segment, type SegmentTranslation } from "@entrelineas/epub-core";
-import type { SegmentCache } from "@entrelineas/translation";
+import { applyTranslation, segmentDocument, type Segment, type SegmentTranslation } from "@eva-reader/epub-core";
+import type { SegmentCache } from "@eva-reader/translation";
 import { useEffect, useImperativeHandle, useRef, useState, type Ref } from "react";
 import type { Preferences } from "@/lib/preferences";
 import { readingCss, type ChapterRenderer } from "@/lib/render-chapter";
@@ -27,7 +27,7 @@ interface Props {
   onKey(key: string): void;
 }
 
-const STYLE_ID = "entrelineas-reading";
+const STYLE_ID = "eva-reader-style";
 
 export function ChapterFrame({ ref, renderer, path, target, cache, preferences, onMove, onLink, onKey }: Props) {
   const frame = useRef<HTMLIFrameElement>(null);

@@ -34,7 +34,7 @@ export function Library() {
 
   return (
     <main className="mx-auto max-w-5xl px-5 py-10 sm:py-16">
-      <p className="font-serif text-xl">Entrelíneas</p>
+      <p className="font-serif text-xl">Eva Reader</p>
       <h1 className="mt-8 max-w-2xl font-serif text-4xl leading-tight text-balance sm:text-5xl">
         Tus libros, en tu idioma y con su formato
       </h1>

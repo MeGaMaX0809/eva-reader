@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
-  transpilePackages: ["@entrelineas/epub-core", "@entrelineas/translation"],
+  transpilePackages: ["@eva-reader/epub-core", "@eva-reader/translation"],
   poweredByHeader: false,
   async headers() {
     return [

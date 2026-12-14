@@ -1,6 +1,6 @@
 "use client";
 
-import { openEpub, resolveHref, splitHref, type EpubBook, type TocEntry } from "@entrelineas/epub-core";
+import { openEpub, resolveHref, splitHref, type EpubBook, type TocEntry } from "@eva-reader/epub-core";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { db, type BookRecord } from "@/lib/db";

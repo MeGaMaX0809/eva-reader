@@ -1,6 +1,6 @@
 "use client";
 
-import { LANGUAGES } from "@entrelineas/translation";
+import { LANGUAGES } from "@eva-reader/translation";
 import { useState } from "react";
 import type { useTranslation } from "./use-translation";
 

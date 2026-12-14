@@ -1,5 +1,5 @@
 {
-  "name": "@entrelineas/translation",
+  "name": "@eva-reader/translation",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -8,6 +8,6 @@
     "typecheck": "tsc -p ."
   },
   "dependencies": {
-    "@entrelineas/epub-core": "workspace:*"
+    "@eva-reader/epub-core": "workspace:*"
   }
 }

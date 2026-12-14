@@ -1,5 +1,5 @@
-import { openEpub } from "@entrelineas/epub-core";
-import { normalizeLanguage } from "@entrelineas/translation";
+import { openEpub } from "@eva-reader/epub-core";
+import { normalizeLanguage } from "@eva-reader/translation";
 import { db } from "./db";
 
 const MAX_BYTES = 100 * 1024 * 1024;

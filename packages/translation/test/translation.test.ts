@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { openEpub } from "@entrelineas/epub-core";
+import { openEpub } from "@eva-reader/epub-core";
 import { describe, expect, it, vi } from "vitest";
 import { BookTranslator, normalizeLanguage, translateSegment, type SegmentCache } from "../src/index";
 

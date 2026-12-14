@@ -1,4 +1,4 @@
-import { resolveHref, serializeXml, type EpubBook } from "@entrelineas/epub-core";
+import { resolveHref, serializeXml, type EpubBook } from "@eva-reader/epub-core";
 import type { Preferences } from "./preferences";
 
 const XHTML = "http://www.w3.org/1999/xhtml";

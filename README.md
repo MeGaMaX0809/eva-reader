@@ -1,4 +1,4 @@
-# Entrelíneas
+# Eva Reader
 
 Lector web que traduce libros EPUB mientras los lees, sin perder su formato, y permite descargar la traducción
 como un libro nuevo. El original nunca se modifica y los libros no salen del dispositivo.
